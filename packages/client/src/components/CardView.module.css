@@ -1,0 +1,57 @@
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 46vh;
+}
+
+.card {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, var(--ygg-surface-raised-color), var(--ygg-panel-background-color));
+  border-radius: var(--ygg-border-radius-large);
+  border: 1px solid var(--ygg-panel-border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--ygg-spacing-x-large);
+  box-shadow: var(--ygg-card-shadow);
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+}
+
+.category {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.text {
+  line-height: 1.25;
+}
+
+.hint {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+}
+
+.correctBadge {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--ygg-border-radius-large);
+  background: color-mix(in srgb, var(--bowl-green) 18%, transparent);
+  border: 3px solid var(--bowl-green);
+  color: var(--bowl-green);
+  font-size: var(--ygg-font-size-2x-large);
+  font-weight: var(--ygg-font-weight-black);
+  opacity: 0;
+  pointer-events: none;
+}

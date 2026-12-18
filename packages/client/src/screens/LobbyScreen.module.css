@@ -1,0 +1,44 @@
+.screen {
+  flex: 1;
+  display: flex;
+  padding-inline: 0;
+}
+.fill {
+  width: 100%;
+}
+
+.code {
+  letter-spacing: 0.15em;
+}
+
+.grow {
+  flex: 1;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero {
+  padding-top: var(--ygg-spacing-large);
+  text-align: center;
+}
+.check {
+  width: 56px;
+  height: 56px;
+  margin-bottom: var(--ygg-spacing-x-small);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--bowl-gradient-go);
+  color: var(--bowl-ink-go);
+  font-size: var(--ygg-font-size-x-large);
+  font-weight: var(--ygg-font-weight-black);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--bowl-green) 30%, transparent);
+}
+
+.footer {
+  margin-top: auto;
+}

@@ -1,0 +1,85 @@
+.screen {
+  flex: 1;
+  display: flex;
+  padding-inline: 0;
+}
+.fill {
+  width: 100%;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.roundBadge {
+  background: linear-gradient(135deg, var(--bowl-pink), var(--bowl-yellow));
+  color: var(--bowl-ink);
+  font-weight: var(--ygg-font-weight-heavy);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.turnBanner {
+  padding: var(--ygg-spacing-small) var(--ygg-spacing-large);
+  border-radius: var(--ygg-border-radius-pill);
+  font-weight: var(--ygg-font-weight-heavy);
+  font-size: var(--ygg-font-size-medium);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.3);
+}
+.teamA {
+  background: linear-gradient(135deg, var(--team-a), var(--team-a-soft));
+  color: var(--team-a-ink);
+}
+.teamB {
+  background: linear-gradient(135deg, var(--team-b), var(--team-b-soft));
+  color: var(--team-b-ink);
+}
+
+.rule {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ygg-spacing-3x-small);
+  padding: var(--ygg-spacing-small) var(--ygg-spacing-large);
+  border-radius: var(--ygg-border-radius-medium);
+  background: var(--ygg-surface-raised-color);
+  border: 1px solid var(--ygg-panel-border-color);
+}
+/* The game's headline actions are a size up from ygg-ui's large. */
+.bigButton {
+  height: 3.75rem;
+  padding-inline: var(--ygg-spacing-2x-large);
+  font-size: var(--ygg-font-size-large);
+  border-radius: var(--ygg-border-radius-medium);
+}
+
+.timerLow {
+  color: var(--team-a);
+}
+
+.lastCorrect {
+  min-height: 1.4em;
+}
+
+.spectatorCard {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 46vh;
+  padding: var(--ygg-spacing-x-large);
+  display: grid;
+  place-items: center;
+  border-radius: var(--ygg-border-radius-large);
+  border: 2px dashed var(--ygg-panel-border-color);
+}
+
+.finalTitle {
+  font-weight: var(--ygg-font-weight-black);
+}
+.winner {
+  background: var(--bowl-gradient-hot);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

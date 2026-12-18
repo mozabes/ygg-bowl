@@ -1,0 +1,19 @@
+.title {
+  font-weight: var(--ygg-font-weight-black);
+  background: var(--bowl-gradient-title);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Container pads its sides; the screen already has padding. */
+.column {
+  padding-inline: 0;
+}
+
+.code input {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  text-align: center;
+  font-weight: var(--ygg-font-weight-bold);
+}

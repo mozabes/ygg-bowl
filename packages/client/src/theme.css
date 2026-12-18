@@ -1,0 +1,105 @@
+/* YggBowl's look, as one ygg-ui theme. Every colour, radius, weight and glow in the app is
+   chosen here; screens only lay things out. Loaded after @mozabes/ygg-ui/styles. */
+:root {
+  color-scheme: dark;
+
+  /* ── brand ── game-specific names for the few things ygg-ui has no role for */
+  --bowl-yellow: #ffc93c;
+  --bowl-pink: #ff3ea5;
+  --bowl-teal: #14e0c4;
+  --bowl-ink: #1a0d14;
+  --bowl-ink-go: #052405;
+  --bowl-green: #6dff6b;
+  --team-a: #ff3b6b;
+  --team-a-soft: #ff7a9c;
+  --team-a-ink: #2c0414;
+  --team-b: #14e0c4;
+  --team-b-soft: #7dffe8;
+  --team-b-ink: #012621;
+  --bowl-gradient-hot: linear-gradient(135deg, var(--bowl-yellow), var(--bowl-pink));
+  --bowl-gradient-go: linear-gradient(135deg, var(--bowl-green), var(--bowl-teal));
+  --bowl-gradient-title: linear-gradient(135deg, var(--bowl-yellow), var(--bowl-pink) 60%, var(--bowl-teal));
+
+  /* ── role ramps ── */
+  --ygg-color-primary-50: var(--ygg-color-pink-50);
+  --ygg-color-primary-100: var(--ygg-color-pink-100);
+  --ygg-color-primary-200: var(--ygg-color-pink-200);
+  --ygg-color-primary-300: var(--ygg-color-pink-300);
+  --ygg-color-primary-400: #ff6dbb;
+  --ygg-color-primary-500: var(--bowl-pink);
+  --ygg-color-primary-600: #e0218a;
+  --ygg-color-primary-700: var(--ygg-color-pink-700);
+  --ygg-color-primary-800: var(--ygg-color-pink-800);
+  --ygg-color-primary-900: var(--ygg-color-pink-900);
+  --ygg-color-primary-950: var(--ygg-color-pink-950);
+  --ygg-color-warning-400: var(--bowl-yellow);
+  --ygg-color-success-400: var(--bowl-green);
+  --ygg-color-danger-400: var(--team-a);
+  --ygg-color-danger-500: var(--team-a);
+
+  /* ── chrome ── */
+  --ygg-body-background-color: #120e1e;
+  --ygg-body-background:
+    radial-gradient(circle at 12% -6%, rgb(255 62 165 / 0.22), transparent 42%),
+    radial-gradient(circle at 88% 4%, rgb(20 224 196 / 0.18), transparent 45%),
+    radial-gradient(circle at 50% 110%, rgb(255 201 60 / 0.12), transparent 50%),
+    #120e1e;
+  --ygg-body-color: #f8f6ff;
+  --ygg-text-strong: #ffffff;
+  --ygg-text-muted: #b3a7d1;
+  --ygg-text-faint: #7d72a0;
+  --ygg-text-accent: var(--bowl-yellow);
+  --ygg-surface-base-color: #120e1e;
+  --ygg-surface-raised-color: #2a2242;
+  --ygg-surface-raised-color-hover: #332a50;
+  --ygg-surface-overlay-color: #1e1830;
+  --ygg-surface-border-soft-color: #2f2748;
+  --ygg-panel-background-color: #1e1830;
+  --ygg-panel-border-color: #453a63;
+
+  --ygg-input-background-color: #120e1e;
+  --ygg-input-background-color-hover: #150f24;
+  --ygg-input-background-color-focus: #150f24;
+  --ygg-input-border-color: #453a63;
+  --ygg-input-border-color-hover: #5c4f82;
+  --ygg-input-border-color-focus: var(--bowl-yellow);
+  --ygg-input-color: var(--ygg-body-color);
+  --ygg-input-placeholder-color: #7d72a0;
+
+  /* ── shape & type ── */
+  --ygg-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ygg-border-radius-small: 8px;
+  --ygg-border-radius-medium: 14px;
+  --ygg-border-radius-large: 22px;
+  --ygg-input-border-radius-medium: 8px;
+  --ygg-input-border-radius-large: 10px;
+  --ygg-input-height-large: 3.25rem;
+  --ygg-input-font-size-large: 1.05rem;
+
+  /* ── components ── */
+  --ygg-button-font-weight: 800;
+  --ygg-button-border-radius: 12px;
+  --ygg-button-primary-background: var(--bowl-gradient-hot);
+  --ygg-button-primary-background-hover: linear-gradient(135deg, #ffd463, #ff5cb3);
+  --ygg-button-primary-background-active: linear-gradient(135deg, #f0b81f, #e8288f);
+  --ygg-button-primary-color: #241a02;
+  --ygg-button-primary-shadow: 0 8px 20px rgb(255 62 165 / 0.25);
+  --ygg-button-success-background: var(--bowl-gradient-go);
+  --ygg-button-success-background-hover: linear-gradient(135deg, #8dff8b, #3ff0d6);
+  --ygg-button-success-background-active: linear-gradient(135deg, #52e650, #10c4ab);
+  --ygg-button-success-color: #052405;
+  --ygg-button-success-shadow: 0 8px 20px rgb(109 255 107 / 0.25);
+
+  --ygg-card-shadow: 0 12px 32px rgb(0 0 0 / 0.5);
+  --ygg-card-body-padding: 20px;
+
+  --ygg-tabs-active-color: var(--bowl-yellow);
+  --ygg-tabs-pill-background: #120e1e;
+  --ygg-tabs-pill-active-background: #2a2242;
+  --ygg-tabs-pill-active-shadow: inset 0 0 0 1px #453a63;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}

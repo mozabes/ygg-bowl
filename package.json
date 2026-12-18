@@ -1,0 +1,12 @@
+{
+  "name": "ygg-salad-bowl",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/server & npm run dev --workspace=packages/client",
+    "build": "npm run build --workspace=packages/server && npm run build --workspace=packages/client",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
