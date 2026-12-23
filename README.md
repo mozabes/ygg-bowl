@@ -2,9 +2,7 @@
 
 A phone-passing party game (Taboo/Charades hybrid, aka "Salad Bowl" / "Fishbowl").
 
-Lives at `~/Yggdrasil/Projects/ygg-games/YggBowl` ([mozabes/ygg-bowl](https://github.com/mozabes/ygg-bowl)).
-Hosted at `ygg-bowl.mikeobrien.io` by `~/Yggdrasil/Projects/ygg-platform` (nginx vhost +
-`yggbowl-server` systemd unit, which hardcode this path). `yggdev` in `~/.bashrc` starts it in dev.
+Play it at [ygg-bowl.mikeobrien.io](https://ygg-bowl.mikeobrien.io).
 
 ## Structure
 
